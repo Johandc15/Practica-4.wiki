@@ -1,0 +1,19 @@
+- [[Home]]
+- **Guías**
+  - [[Instalación y configuración]]
+  - [[Arquitectura]]
+  - [[Modelo de datos (Firestore)]]
+  - [[Notificaciones y alarmas]]
+  - [[Seguridad y privacidad]]
+  - [[Pruebas y calidad]]
+- **Producto**
+  - [[Características]]
+  - [[Roles y vistas]]
+  - [[Cronograma]]
+  - [[Roadmap]]
+  - [[Changelog]]
+- **Soporte**
+  - [[FAQ]]
+  - [[Troubleshooting]]
+  - [[Contribuir]]
+  - [[Licencia]]
