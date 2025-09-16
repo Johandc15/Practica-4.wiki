@@ -4,7 +4,7 @@
 
 | Actividad                                                               | Fecha limite        | Responsable      | Completado   |
 |:------------------------------------------------------------------------|:--------------------|:-----------------|:-------------|
-| Configuración de base de datos en la nube                               | 2025-09-06 00:00:00 | Johan Vargas     | True         |
+| Configuración de base de datos en la nube                               | 2025-09-06 00:00:00 | Johan Vargas     | Completado   |
 | Integración inicial de la base de datos con la app                      | 2025-09-06 00:00:00 | Juan Rodriguez   | True         |
 | Diseño de pantallas principales                                         | 2025-09-06 00:00:00 | Juan Rodriguez   | True         |
 | Implementación de UI base en Android                                    | 2025-09-06 00:00:00 | Johan Vargas     | True         |
